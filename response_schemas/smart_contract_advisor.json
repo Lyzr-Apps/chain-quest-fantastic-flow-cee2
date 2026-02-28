@@ -1,0 +1,60 @@
+{
+  "agent_name": "Smart Contract Advisor Agent",
+  "agent_id": "69a28e48dd5a942ec2a6e6cd",
+  "agent_type": "json",
+  "accessor": "result.response",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "explanation": {
+        "type": "string",
+        "description": "Clear explanation of the concept or issue"
+      },
+      "technical_details": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Technical details about the contract interaction"
+      },
+      "gas_tips": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Gas optimization tips"
+      },
+      "security_warnings": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Security warnings and risk alerts"
+      },
+      "step_by_step": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Step-by-step instructions"
+      },
+      "helpful_links": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Helpful links and resources"
+      }
+    },
+    "required": [
+      "explanation",
+      "technical_details",
+      "gas_tips",
+      "security_warnings",
+      "step_by_step",
+      "helpful_links"
+    ],
+    "additionalProperties": false
+  }
+}

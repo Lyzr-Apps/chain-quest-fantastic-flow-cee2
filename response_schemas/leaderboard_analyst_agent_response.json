@@ -1,0 +1,34 @@
+{
+  "agent_name": "Leaderboard Analyst Agent",
+  "agent_id": "69a28e4800b22915dd81e1cd",
+  "description": "Analyzes competitive positioning, provides rank-climbing strategies, identifies earning gaps, recommends optimal play patterns and NFT combinations to unlock leaderboard reward multipliers",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "rank_analysis": "string",
+    "current_tier": "string",
+    "next_tier_gap": "string",
+    "climbing_strategies": [
+      "string"
+    ],
+    "nft_optimization": [
+      "string"
+    ],
+    "time_projection": "string",
+    "recommended_focus": "string"
+  },
+  "example_response": {
+    "rank_analysis": "sample string",
+    "current_tier": "sample string",
+    "next_tier_gap": "sample string",
+    "climbing_strategies": [
+      "sample string"
+    ],
+    "nft_optimization": [
+      "sample string"
+    ],
+    "time_projection": "sample string",
+    "recommended_focus": "sample string"
+  }
+}

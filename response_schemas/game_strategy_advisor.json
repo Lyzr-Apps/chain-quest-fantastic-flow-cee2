@@ -1,0 +1,54 @@
+{
+  "agent_name": "Game Strategy Advisor Agent",
+  "agent_id": "69a28e47dd5a942ec2a6e6cb",
+  "agent_type": "json",
+  "accessor": "result.response",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "strategy_overview": {
+        "type": "string",
+        "description": "A comprehensive overview of the recommended strategy"
+      },
+      "earning_tips": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "List of actionable earning tips"
+      },
+      "nft_recommendations": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "NFT fusion and upgrade recommendations"
+      },
+      "staking_advice": {
+        "type": "string",
+        "description": "Detailed staking vs active play advice"
+      },
+      "leaderboard_strategy": {
+        "type": "string",
+        "description": "Strategy for climbing the leaderboard"
+      },
+      "priority_actions": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Ordered list of priority actions to take"
+      }
+    },
+    "required": [
+      "strategy_overview",
+      "earning_tips",
+      "nft_recommendations",
+      "staking_advice",
+      "leaderboard_strategy",
+      "priority_actions"
+    ],
+    "additionalProperties": false
+  }
+}

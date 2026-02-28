@@ -1,0 +1,36 @@
+{
+  "agent_name": "Game Strategy Advisor Agent",
+  "agent_id": "69a28e47dd5a942ec2a6e6cb",
+  "description": "Provides personalized play-to-earn strategy advice, NFT upgrade paths, fusion recommendations, staking optimization tips, and earning multiplier guidance based on player's described holdings and goals",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "strategy_overview": "string",
+    "earning_tips": [
+      "string"
+    ],
+    "nft_recommendations": [
+      "string"
+    ],
+    "staking_advice": "string",
+    "leaderboard_strategy": "string",
+    "priority_actions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "strategy_overview": "sample string",
+    "earning_tips": [
+      "sample string"
+    ],
+    "nft_recommendations": [
+      "sample string"
+    ],
+    "staking_advice": "sample string",
+    "leaderboard_strategy": "sample string",
+    "priority_actions": [
+      "sample string"
+    ]
+  }
+}

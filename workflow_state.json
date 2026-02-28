@@ -1,0 +1,37 @@
+{
+  "agents": {
+    "game_strategy_agent": {
+      "agent_id": "69a28e47dd5a942ec2a6e6cb",
+      "name": "Game Strategy Advisor Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.6,
+      "top_p": 0.9,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    },
+    "smart_contract_agent": {
+      "agent_id": "69a28e48dd5a942ec2a6e6cd",
+      "name": "Smart Contract Advisor Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.4,
+      "top_p": 0.9,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    },
+    "leaderboard_agent": {
+      "agent_id": "69a28e4800b22915dd81e1cd",
+      "name": "Leaderboard Analyst Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.5,
+      "top_p": 0.9,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "agent_name": "Smart Contract Advisor Agent",
+  "agent_id": "69a28e48dd5a942ec2a6e6cd",
+  "description": "Explains smart contract interactions, helps players understand transaction details, gas optimization tips, minting/staking mechanics, and troubleshoots on-chain issues",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "explanation": "string",
+    "technical_details": [
+      "string"
+    ],
+    "gas_tips": [
+      "string"
+    ],
+    "security_warnings": [
+      "string"
+    ],
+    "step_by_step": [
+      "string"
+    ],
+    "helpful_links": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "explanation": "sample string",
+    "technical_details": [
+      "sample string"
+    ],
+    "gas_tips": [
+      "sample string"
+    ],
+    "security_warnings": [
+      "sample string"
+    ],
+    "step_by_step": [
+      "sample string"
+    ],
+    "helpful_links": [
+      "sample string"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "agent_name": "Leaderboard Analyst Agent",
+  "agent_id": "69a28e4800b22915dd81e1cd",
+  "agent_type": "json",
+  "accessor": "result.response",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "rank_analysis": {
+        "type": "string",
+        "description": "Analysis of current competitive position"
+      },
+      "current_tier": {
+        "type": "string",
+        "description": "Current tier and multiplier"
+      },
+      "next_tier_gap": {
+        "type": "string",
+        "description": "Gap to the next tier threshold"
+      },
+      "climbing_strategies": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Rank-climbing strategies"
+      },
+      "nft_optimization": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "NFT combination optimization tips"
+      },
+      "time_projection": {
+        "type": "string",
+        "description": "Estimated time to reach next tier"
+      },
+      "recommended_focus": {
+        "type": "string",
+        "description": "Primary area to focus on"
+      }
+    },
+    "required": [
+      "rank_analysis",
+      "current_tier",
+      "next_tier_gap",
+      "climbing_strategies",
+      "nft_optimization",
+      "time_projection",
+      "recommended_focus"
+    ],
+    "additionalProperties": false
+  }
+}

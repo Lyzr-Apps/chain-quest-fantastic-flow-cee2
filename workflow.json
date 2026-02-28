@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Player Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "game_strategy_agent",
+      "type": "Agent",
+      "label": "Game Strategy Advisor Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "smart_contract_agent",
+      "type": "Agent",
+      "label": "Smart Contract Advisor Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "leaderboard_agent",
+      "type": "Agent",
+      "label": "Leaderboard Analyst Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "game_strategy_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "smart_contract_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "leaderboard_agent"
+    }
+  ]
+}
